@@ -1,4 +1,4 @@
-<div align="center">
+﻿<div align="center">
 
 # Matheus Farias Scherer
 ### Data Engineer • Arquitetura de Dados, Pipelines ETL/ELT & Sistemas Distribuídos
@@ -39,8 +39,8 @@ Engenheiro de Dados com capacidade de **projetar, construir e colocar em produç
 
 | Sistema / Repositório | Arquitetura & Resolução de Problema | Tecnologias |
 | :--- | :--- | :--- |
+| **[bank-ledger-reconciliation-engine](https://github.com/matheusscherer/bank-ledger-reconciliation-engine)** | **Conciliação Bancária & Idempotência:** Motor de cruzamento transacional (PIX/TED) entre Core Bancário e Liquidação, com detecção de divergências e trilha de auditoria ACID. | `Python` `PostgreSQL` `Docker` `ACID` |
 | **[pipeline-etl-banco-central](https://github.com/matheusscherer/pipeline-etl-banco-central)** | **Ingestão Financeira & Medalhão:** Pipeline automatizado que extrai séries cambiais (API PTAX/BACEN), aplica saneamento na camada Silver e consolida séries históricas auditáveis em PostgreSQL (Gold). | `Python` `PostgreSQL` `ETL` `REST API` |
 | **[torre-controle-dw](https://github.com/matheusscherer/torre-controle-dw)** | **Data Warehouse & Modelagem Dimensional:** Arquitetura Star Schema para consolidação de indicadores operacionais críticos, rastreamento de SLA e volumetria de alta escala. | `SQL` `Data Warehouse` `Star Schema` `ETL` |
-| **[validador_dados](https://github.com/matheusscherer/validador_dados)** | **Data Quality & Governança:** Framework automatizado de validação de contratos de dados, regras de negócio e integridade de schema integrado a esteiras de CI/CD. | `Python` `Pytest` `Data Quality` `CI/CD` |
+| **[validador_dados](https://github.com/matheusscherer/validador_dados)** | **Data Quality & Governança:** Framework automatizado de validação de contratos de dados, regras de negócio e integridade de schema integrado a rotinas de CI/CD. | `Python` `Pytest` `Data Quality` `CI/CD` |
 | **[api-auth-jwt](https://github.com/matheusscherer/api-auth-jwt)** | **Segurança & Backend de Dados:** API RESTful estruturada para tráfego seguro de dados corporativos com autenticação JWT, criptografia e controle granular de permissões. | `Python` `FastAPI` `JWT` `Security` |
-| **[rpa-automation-platform](https://github.com/matheusscherer/-enterprise-rpa-platform-)** | **Orquestração & Resiliência:** Plataforma conteinerizada de execução de rotinas distribuídas com gerenciamento
