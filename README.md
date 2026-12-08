@@ -1,4 +1,4 @@
-<div align="center">
+﻿<div align="center">
 
 # Matheus Farias Scherer
 ### Data Engineer • Arquitetura de Dados, Pipelines ETL/ELT & Sistemas Distribuídos
