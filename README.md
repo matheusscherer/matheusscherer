@@ -1,7 +1,7 @@
 <div align="center">
 
 # Matheus Farias Scherer
-### Data Engineer | Python • SQL • PostgreSQL • ETL/ELT • Docker
+### Data Engineer • Arquitetura de Dados, Pipelines ETL/ELT & Sistemas Distribuídos
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-scherermatheus-14151A?style=for-the-badge&logo=linkedin&logoColor=D4AF37)](https://www.linkedin.com/in/scherermatheus)
 [![GitHub](https://img.shields.io/badge/GitHub-matheusscherer-14151A?style=for-the-badge&logo=github&logoColor=D4AF37)](https://github.com/matheusscherer)
@@ -10,21 +10,37 @@
 
 ---
 
-### Engenharia & Arquitetura de Dados
+### Arquitetura & Engenharia de Dados
 
-**Data Engineer** com foco na construção de **pipelines ETL/ELT resilientes, modelagem dimensional (Data Warehouse) e governança de dados** para ambientes financeiros e operações críticas.
+Engenheiro de Dados com capacidade de **projetar, construir e colocar em produção ecossistemas completos de dados** — da ingestão bruta de APIs e sistemas transacionais até Data Warehouses modelados para alta performance e APIs de consumo seguro.
 
-- **Engenharia & Orquestração de Pipelines:** Desenvolvimento de fluxos de ingestão e transformação em **Python** e **SQL** com idempotência, tratamento de exceções, políticas de *retry*, logs estruturados e conteinerização via **Docker** e **GitHub Actions (CI/CD)**.
-- **Arquitetura & Modelagem de Dados:** Implementação da **Arquitetura Medalhão (Bronze, Silver, Gold)** e modelagem dimensional (**Star Schema**) em bancos relacionais (**PostgreSQL**, **MySQL**, **SQLite**) estruturados para escala e confiabilidade.
-- **Data Quality & Governança:** Criação de motores automatizados de validação de contratos de dados, checagem rigorosa de schema, tipagem, duplicidade e integridade referencial antes da carga analítica.
+- **Engenharia & Orquestração de Pipelines (ETL/ELT):** Construção de pipelines idempotentes e tolerantes a falhas em **Python** e **SQL**, com tratamento de exceções, políticas de *retry*, logs estruturados, testes automatizados (`pytest`) e deploy conteinerizado via **Docker** e **GitHub Actions (CI/CD)**.
+- **Arquitetura Medalhão & Data Warehousing:** Estruturação de Data Lakes/Lakehouses em camadas (**Bronze, Silver, Gold**) e modelagem dimensional (**Star Schema / Snowflake**) em **PostgreSQL**, garantindo integridade referencial, histórico e baixa latência em consultas analíticas.
+- **Data Quality & Governança:** Implementação de motores proprietários de validação de contratos de dados, bloqueio automático de anomalias de schema, tipagem e duplicidade antes da persistência na camada produtiva.
+- **APIs & Backend de Dados:** Desenvolvimento de microsserviços e APIs RESTful de alta performance (**FastAPI**) com autenticação **JWT**, controle de acesso e integração entre bancos de dados e aplicações externas.
 
 ---
 
-### Stack Técnica
+### Stack Tecnológica
 
 ![Python](https://img.shields.io/badge/Python-14151A?style=flat-square&logo=python&logoColor=D4AF37)
 ![SQL](https://img.shields.io/badge/SQL-14151A?style=flat-square&logo=postgresql&logoColor=D4AF37)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-14151A?style=flat-square&logo=postgresql&logoColor=D4AF37)
 ![Pandas](https://img.shields.io/badge/Pandas-14151A?style=flat-square&logo=pandas&logoColor=D4AF37)
 ![FastAPI](https://img.shields.io/badge/FastAPI-14151A?style=flat-square&logo=fastapi&logoColor=D4AF37)
-![Docker](
+![Docker](https://img.shields.io/badge/Docker-14151A?style=flat-square&logo=docker&logoColor=D4AF37)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-14151A?style=flat-square&logo=githubactions&logoColor=D4AF37)
+![Pytest](https://img.shields.io/badge/Pytest-14151A?style=flat-square&logo=pytest&logoColor=D4AF37)
+![Git](https://img.shields.io/badge/Git-14151A?style=flat-square&logo=git&logoColor=D4AF37)
+
+---
+
+### Ecossistema de Projetos em Produção
+
+| Sistema / Repositório | Arquitetura & Resolução de Problema | Tecnologias |
+| :--- | :--- | :--- |
+| **[pipeline-etl-banco-central](https://github.com/matheusscherer/pipeline-etl-banco-central)** | **Ingestão Financeira & Medalhão:** Pipeline automatizado que extrai séries cambiais (API PTAX/BACEN), aplica saneamento na camada Silver e consolida séries históricas auditáveis em PostgreSQL (Gold). | `Python` `PostgreSQL` `ETL` `REST API` |
+| **[torre-controle-dw](https://github.com/matheusscherer/torre-controle-dw)** | **Data Warehouse & Modelagem Dimensional:** Arquitetura Star Schema para consolidação de indicadores operacionais críticos, rastreamento de SLA e volumetria de alta escala. | `SQL` `Data Warehouse` `Star Schema` `ETL` |
+| **[validador_dados](https://github.com/matheusscherer/validador_dados)** | **Data Quality & Governança:** Framework automatizado de validação de contratos de dados, regras de negócio e integridade de schema integrado a esteiras de CI/CD. | `Python` `Pytest` `Data Quality` `CI/CD` |
+| **[api-auth-jwt](https://github.com/matheusscherer/api-auth-jwt)** | **Segurança & Backend de Dados:** API RESTful estruturada para tráfego seguro de dados corporativos com autenticação JWT, criptografia e controle granular de permissões. | `Python` `FastAPI` `JWT` `Security` |
+| **[rpa-automation-platform](https://github.com/matheusscherer/-enterprise-rpa-platform-)** | **Orquestração & Resiliência:** Plataforma conteinerizada de execução de rotinas distribuídas com gerenciamento
