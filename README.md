@@ -1,36 +1,36 @@
 # Matheus Scherer
 
-### Engenharia de Dados e Automação | Python · SQL · ETL · Qualidade de Dados
+### Engenharia de Dados e Automação | Python · SQL · ETL/ELT · Qualidade de Dados
 
-Construo projetos de portfólio para ingestão, transformação, validação e análise de dados operacionais. Os exemplos publicados usam dados sintéticos ou fontes públicas; não representam resultados de clientes nem ROI medido.
+Desenvolvo projetos de portfólio para ingestão, transformação, validação e análise de dados operacionais. Os exemplos publicados usam dados sintéticos ou fontes públicas; não representam resultados de clientes nem ROI medido.
 
 ## Projetos em destaque
 
-| Projeto | O que demonstra | Evidência e limites |
+| Projeto | Evidência técnica | Escopo e limites |
 |---|---|---|
-| [Pipeline ETL — Banco Central](https://github.com/matheusscherer/pipeline-etl-banco-central) | Consumo da API PTAX, transformação com Pandas e carga em SQLite | Pipeline modular, testes e CI. Projeto demonstrativo com fonte pública. |
-| [Data Validator](https://github.com/matheusscherer/validador_dados) | Regras de qualidade para CSV, relatório Markdown e histórico SQLite | Dados de exemplo sintéticos; README documenta limitações do IQR e ausência de schema versionado. |
-| [Bank Ledger Reconciliation Engine](https://github.com/matheusscherer/bank-ledger-reconciliation-engine) | Reconciliação de eventos sintéticos com Polars e PostgreSQL | Protótipo de portfólio. Não integra com bancos nem comprova capacidade de produção ou conformidade regulatória. |
-| [Sales Report Automation](https://github.com/matheusscherer/sales-report-automation) | Consolidação de CSVs, métricas e publicação opcional no Notion | Os arquivos de demonstração usam schema comum; não há integração com APIs Shopify/Mercado Livre. |
+| [pipeline-etl-banco-central](https://github.com/matheusscherer/pipeline-etl-banco-central) | Consome a API pública PTAX, transforma dados com Pandas e grava tabelas diárias e agregações semanais em SQLite. | Pipeline demonstrativo com fonte pública; SQLite funciona como Data Warehouse simplificado neste projeto. |
+| [validador_dados](https://github.com/matheusscherer/validador_dados) | Validação de arquivos CSV e regras de qualidade de dados. | Dados de exemplo sintéticos; consulte o README do repositório para regras e limitações implementadas. |
+| [bank-ledger-reconciliation-engine](https://github.com/matheusscherer/bank-ledger-reconciliation-engine) | Reconcilia eventos sintéticos com Polars e persiste o ledger Gold e a quarentena no PostgreSQL. Usa pytest, Docker Compose e GitHub Actions. | Bronze e Silver estão definidos como base de schema SQL; o pipeline atual transforma esses dados em memória e não persiste nessas camadas. Documentos de pagador e IDs de transação são pseudonimizados com HMAC. É um protótipo, sem integração bancária ou certificação regulatória. |
+| [sales-report-automation](https://github.com/matheusscherer/sales-report-automation) | Consolida arquivos CSV e gera métricas e relatórios, com publicação opcional no Notion. | Demonstração com arquivos de exemplo; não integra com APIs Shopify ou Mercado Livre. |
 
-## Projetos complementares
+## Projetos complementares de Backend
 
-Os projetos abaixo demonstram desenvolvimento backend em Node.js e complementam o foco principal em Python e dados:
+- [api-auth-jwt](https://github.com/matheusscherer/api-auth-jwt) — autenticação JWT e refresh tokens.
+- [todo-api](https://github.com/matheusscherer/todo-api) — API REST com autenticação, filtros e persistência.
+- [url-shortener](https://github.com/matheusscherer/url-shortener) — redirecionamentos, métricas de cliques, PostgreSQL e cache Redis.
 
-- [API Auth JWT](https://github.com/matheusscherer/api-auth-jwt) — autenticação e refresh tokens.
-- [Todo API](https://github.com/matheusscherer/todo-api) — API REST com autenticação, filtros e persistência.
-- [URL Shortener](https://github.com/matheusscherer/url-shortener) — redirects, métricas de cliques, PostgreSQL e cache Redis.
+## Tecnologias demonstradas
 
-## Stack demonstrada nos repositórios
+- **Dados:** Python, Pandas, Polars, SQL, SQLite e PostgreSQL.
+- **Engenharia:** ETL/ELT, contratos e qualidade de dados, deduplicação, idempotência e conceitos de Arquitetura Medalhão.
+- **Entrega:** Docker Compose, pytest e GitHub Actions.
+- **Backend complementar:** Node.js, Express, Prisma, APIs REST e Jest.
 
-**Python:** Pandas, Polars, Requests, pytest  
-**Dados:** SQL, SQLite, PostgreSQL, validação de CSV, ETL  
-**Entrega:** Docker Compose, GitHub Actions, APIs REST  
-**Backend complementar:** Node.js, Express, Prisma, Jest
+A Arquitetura Medalhão aparece em níveis diferentes entre os projetos: no pipeline Banco Central, como ETL para tabelas analíticas em SQLite; no projeto de reconciliação, Bronze e Silver existem como schema, enquanto o processamento atual é em memória e a persistência ocorre em Gold e quarentena.
 
-## Como ler os resultados
+## Como interpretar métricas
 
-Métricas geradas por bases sintéticas são identificadas como demonstrações. Benchmarks devem informar volume, ambiente e comando de reprodução; não uso números de exemplo como resultado operacional ou economia de cliente.
+Métricas de dados sintéticos são demonstrações. Benchmarks devem informar volume, ambiente e comando para reprodução; não apresento dados de exemplo como resultado operacional ou economia de clientes.
 
 ## Contato
 
