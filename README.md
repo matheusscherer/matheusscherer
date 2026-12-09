@@ -1,45 +1,37 @@
 # Matheus Scherer
 
-### Engenharia de Dados | ETL/ELT • Arquitetura Medalhão • Data Warehouse • Qualidade de Dados • Docker
+### Engenharia de Dados e Automação | Python · SQL · ETL · Qualidade de Dados
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/scherermatheus)
-[![GitHub](https://img.shields.io/badge/GitHub-111111?style=for-the-badge&logo=github&logoColor=white)](https://github.com/matheusscherer)
+Construo projetos de portfólio para ingestão, transformação, validação e análise de dados operacionais. Os exemplos publicados usam dados sintéticos ou fontes públicas; não representam resultados de clientes nem ROI medido.
 
----
+## Projetos em destaque
 
-## Resumo de Engenharia
+| Projeto | O que demonstra | Evidência e limites |
+|---|---|---|
+| [Pipeline ETL — Banco Central](https://github.com/matheusscherer/pipeline-etl-banco-central) | Consumo da API PTAX, transformação com Pandas e carga em SQLite | Pipeline modular, testes e CI. Projeto demonstrativo com fonte pública. |
+| [Data Validator](https://github.com/matheusscherer/validador_dados) | Regras de qualidade para CSV, relatório Markdown e histórico SQLite | Dados de exemplo sintéticos; README documenta limitações do IQR e ausência de schema versionado. |
+| [Bank Ledger Reconciliation Engine](https://github.com/matheusscherer/bank-ledger-reconciliation-engine) | Reconciliação de eventos sintéticos com Polars e PostgreSQL | Protótipo de portfólio. Não integra com bancos nem comprova capacidade de produção ou conformidade regulatória. |
+| [Sales Report Automation](https://github.com/matheusscherer/sales-report-automation) | Consolidação de CSVs, métricas e publicação opcional no Notion | Os arquivos de demonstração usam schema comum; não há integração com APIs Shopify/Mercado Livre. |
 
-Construção de pipelines de dados resilientes e governados para contextos financeiros e operacionais críticos. Foco em ingestão confiável, modelagem dimensional, qualidade de dados e entrega analítica com rastreabilidade.
+## Projetos complementares
 
-* **Pipelines ETL/ELT:** Ingestão de APIs e arquivos com idempotência, tratamento de exceções, políticas de *retry*, logs estruturados e controle de falhas.
-* **Arquitetura Medalhão:** Camadas **Bronze / Silver / Gold** com validação de contratos, tipagem, deduplicação e persistência relacional.
-* **Data Warehouse & Modelagem:** Modelagem dimensional (*Star Schema*), granularidade clara, SLA e rastreabilidade de ponta a ponta.
-* **Data Quality & Governança:** Validação de esquemas, bloqueio de anomalias, *dead letter queue* e testes automatizados em CI.
-* **Infraestrutura:** Conteinerização com **Docker** e automação via **GitHub Actions (CI/CD)**.
+Os projetos abaixo demonstram desenvolvimento backend em Node.js e complementam o foco principal em Python e dados:
 
----
+- [API Auth JWT](https://github.com/matheusscherer/api-auth-jwt) — autenticação e refresh tokens.
+- [Todo API](https://github.com/matheusscherer/todo-api) — API REST com autenticação, filtros e persistência.
+- [URL Shortener](https://github.com/matheusscherer/url-shortener) — redirects, métricas de cliques, PostgreSQL e cache Redis.
 
-## Stack Principal
+## Stack demonstrada nos repositórios
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square&logo=databricks&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=github-actions&logoColor=white)
-![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
-![REST API](https://img.shields.io/badge/REST_APIs-0F172A?style=flat-square&logo=fastapi&logoColor=white)
+**Python:** Pandas, Polars, Requests, pytest  
+**Dados:** SQL, SQLite, PostgreSQL, validação de CSV, ETL  
+**Entrega:** Docker Compose, GitHub Actions, APIs REST  
+**Backend complementar:** Node.js, Express, Prisma, Jest
 
----
+## Como ler os resultados
 
-## Projetos em Destaque
+Métricas geradas por bases sintéticas são identificadas como demonstrações. Benchmarks devem informar volume, ambiente e comando de reprodução; não uso números de exemplo como resultado operacional ou economia de cliente.
 
-| Projeto | Arquitetura & Impacto Técnico | Stack |
-| :--- | :--- | :--- |
-| [pipeline-etl-banco-central](https://github.com/matheusscherer/pipeline-etl-banco-central) | Ingestão automatizada da API PTAX do Banco Central, processamento em camadas (**Bronze, Silver, Gold / Medalhão**) e persistência relacional com controle de falhas. | `Python` `PostgreSQL` `ETL` `API REST` |
-| [validador_dados](https://github.com/matheusscherer/validador_dados) | Motor de *Data Quality* e governança: validação de contratos e esquemas, bloqueio de anomalias, tratamento de exceções e testes automatizados em CI. | `Python` `Pytest` `Data Quality` `CI/CD` |
-| [torre-controle-dw](https://github.com/matheusscherer/torre-controle-dw) | Modelagem dimensional (**Data Warehouse**) e consolidação de métricas operacionais, SLA e rastreabilidade. | `SQL` `Modelagem Dimensional` `ETL` `Analytics` |
-| [mecanismo de reconciliação bancária](https://github.com/matheusscherer/bank-ledger-reconciliation-engine) | Reconciliação financeira e bancária em camadas com validação de contratos, mascaramento LGPD, idempotência e persistência/testes em PostgreSQL. | `Python` `PostgreSQL` `Idempotência` `LGPD` |
+## Contato
 
----
-
-> *"Dados confiáveis nascem de contratos claros, pipelines idempotentes e testes que falham cedo antes de chegar ao negócio."*
+[LinkedIn](https://linkedin.com/in/scherermatheus) · [GitHub](https://github.com/matheusscherer)
